@@ -2,15 +2,6 @@
 
 I'm a passionate software engineer with a love for coding and problem-solving. Welcome to my GitHub profile! Here, you'll find a collection of projects and repositories showcasing my skills and interests.
 
-## Selected work
-
-| Project | What to explore |
-| --- | --- |
-| [MyGram](https://github.com/rizkyyusfian/golang-dts-finalproject) | Go, PostgreSQL and JWT authentication with an interactive API reference |
-| [Tokopedia Play](https://github.com/rizkyyusfian/tokopediaplay-react) | A React video catalog connected to an Express and MongoDB API |
-| [Movie review sentiment](https://github.com/rizkyyusfian/SentimentAnalysis-50kIMDBMovieReviews) | Text classification on 50,000 reviews and duplicate detection |
-| [Spotify popularity analysis](https://github.com/rizkyyusfian/spotify-popularity-analysis) | Collaborative regression study and track-level dataset checks |
-
 ## 💫 About Me
 
 - 🎓 Graduated in Computer Science from Ubaya University.
@@ -49,14 +40,14 @@ I'm a passionate software engineer with a love for coding and problem-solving. W
 ---
 [![](https://visitcount.itsvg.in/api?id=rizkyyusfian&icon=0&color=6)](https://visitcount.itsvg.in)
 
-## 💰 You can help me by Donating
+## 💰 You can help me by donating
 [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/https://bmc.link/rizkyyusfian) [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/ko-fi.com/rizkyyusfian) 
+
+## Author
+
+Muhammad Rizky Yusfian Yusuf ([@rizkyyusfian](https://github.com/rizkyyusfian))
 
 <!--- 
 rizkyyusfian/rizkyyusfian is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
-
-## Author
-
-Muhammad Rizky Yusfian Yusuf ([@rizkyyusfian](https://github.com/rizkyyusfian)). [MIT](LICENSE) covers original contributions only. Third-party assets, datasets and dependencies retain their own terms.
