@@ -1,6 +1,15 @@
-# Hi there, I'm Rizky Yusfian 👋
+# Hi there, I'm Muhammad Rizky Yusfian Yusuf 👋
 
 I'm a passionate software engineer with a love for coding and problem-solving. Welcome to my GitHub profile! Here, you'll find a collection of projects and repositories showcasing my skills and interests.
+
+## Selected work
+
+| Project | What to explore |
+| --- | --- |
+| [MyGram](https://github.com/rizkyyusfian/golang-dts-finalproject) | Go, PostgreSQL and JWT authentication with an interactive API reference |
+| [Tokopedia Play](https://github.com/rizkyyusfian/tokopediaplay-react) | A React video catalog connected to an Express and MongoDB API |
+| [Movie review sentiment](https://github.com/rizkyyusfian/SentimentAnalysis-50kIMDBMovieReviews) | Text classification on 50,000 reviews and duplicate detection |
+| [Spotify popularity analysis](https://github.com/rizkyyusfian/spotify-popularity-analysis) | Collaborative regression study and track-level dataset checks |
 
 ## 💫 About Me
 
@@ -47,3 +56,7 @@ I'm a passionate software engineer with a love for coding and problem-solving. W
 rizkyyusfian/rizkyyusfian is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
+
+## Author
+
+Muhammad Rizky Yusfian Yusuf ([@rizkyyusfian](https://github.com/rizkyyusfian)). [MIT](LICENSE) covers original contributions only. Third-party assets, datasets and dependencies retain their own terms.
